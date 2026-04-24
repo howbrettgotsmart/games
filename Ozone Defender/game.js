@@ -764,6 +764,9 @@ canvas.addEventListener("touchmove", (event) => {
 
 window.addEventListener("keydown", (event) => {
   keys[event.key] = true;
+  if (event.key === "ArrowLeft" || event.key === "ArrowRight" || event.key === "a" || event.key === "d") {
+    pointer.active = false;
+  }
   if (event.key === " " || event.key === "Enter") {
     event.preventDefault();
     shoot();
