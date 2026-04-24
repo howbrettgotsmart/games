@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ozone Defender</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="page-shell">
+    <section class="game-card" aria-label="Ozone Defender game">
+      <div class="cabinet-top">
+        <p class="eyebrow">Retro Science Arcade</p>
+        <h1>Ozone Defender</h1>
+        <p class="subtitle">Stop CFCs before UV light turns them into ozone-destroying chlorine.</p>
+      </div>
+
+      <div class="canvas-wrap">
+        <canvas id="gameCanvas" width="960" height="600" aria-label="Playable educational arcade game about CFCs and ozone depletion"></canvas>
+      </div>
+
+      <div class="control-panel">
+        <div>
+          <strong>Controls</strong>
+          <span>Move: mouse or arrow keys</span>
+          <span>Shoot: click, space, or tap</span>
+        </div>
+        <div>
+          <strong>Goal</strong>
+          <span>Protect ozone for 90 seconds.</span>
+          <span>Chlorine is reused, so stop CFCs early.</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="game.js"></script>
+</body>
+</html>
